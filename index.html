@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="de" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Bomba - Emotionales Comeback</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&amp;family=Comic+Neue:wght@400;700&amp;display=swap" rel="stylesheet">
+  <style>
+    body { box-sizing: border-box; }
+    .font-bangers { font-family: 'Bangers', cursive; }
+    .font-comic { font-family: 'Comic Neue', cursive; }
+    
+    @keyframes bounce-crazy { 0%, 100% { transform: translateY(0) rotate(0deg); } 25% { transform: translateY(-20px) rotate(-5deg); } 50% { transform: translateY(0) rotate(5deg); } 75% { transform: translateY(-10px) rotate(-3deg); } }
+    @keyframes shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-10px) rotate(-5deg); } 75% { transform: translateX(10px) rotate(5deg); } }
+    @keyframes pulse-glow { 0%, 100% { box-shadow: 0 0 20px rgba(255, 107, 107, 0.5); } 50% { box-shadow: 0 0 40px rgba(255, 107, 107, 0.8); } }
+    @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-15px); } }
+    @keyframes fall { 0% { transform: translateY(-100px) rotate(0deg); opacity: 1; } 100% { transform: translateY(100vh) rotate(360deg); opacity: 0; } }
+    
+    .animate-bounce-crazy { animation: bounce-crazy 1s infinite; }
+    .animate-shake { animation: shake 0.5s infinite; }
+    .animate-pulse-glow { animation: pulse-glow 2s infinite; }
+    .animate-float { animation: float 3s ease-in-out infinite; }
+    .emoji-rain { position: absolute; font-size: 2rem; animation: fall 3s linear infinite; }
+    
+    .slide { display: none; opacity: 0; transition: opacity 0.5s ease; }
+    .slide.active { display: flex; opacity: 1; }
+    .meme-img { border: 4px solid #000; border-radius: 12px; box-shadow: 5px 5px 0 #000; }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full font-comic overflow-auto">
+  <div id="app" class="h-full w-full relative overflow-hidden" style="background: linear-gradient(135deg, #ff6b6b 0%, #ffc107 50%, #ff6b6b 100%);"><!-- Slide 0: Title -->
+   <div class="slide active h-full w-full flex-col items-center justify-center p-8 text-center relative" data-slide="0">
+    <div class="absolute inset-0 overflow-hidden pointer-events-none">
+     <div class="emoji-rain" style="left: 10%;">
+      🍕
+     </div>
+     <div class="emoji-rain" style="left: 30%; animation-delay: 0.5s;">
+      💔
+     </div>
+     <div class="emoji-rain" style="left: 50%; animation-delay: 1s;">
+      🔥
+     </div>
+     <div class="emoji-rain" style="left: 70%; animation-delay: 1.5s;">
+      💣
+     </div>
+     <div class="emoji-rain" style="left: 90%; animation-delay: 2s;">
+      😭
+     </div>
+    </div>
+    <div class="relative z-10">
+     <div class="text-9xl animate-bounce-crazy mb-4">
+      💣
+     </div>
+     <h1 id="main-title" class="font-bangers text-8xl md:text-9xl text-white drop-shadow-[4px_4px_0_#000] animate-pulse-glow">LA BOMBA</h1>
+     <p class="text-3xl text-white font-bold mt-4 drop-shadow-[2px_2px_0_#000]">Emotionales Comeback! 🚀</p>
+    </div>
+   </div><!-- Slide 1: Das Problem -->
+   <div class="slide h-full w-full flex-col items-center justify-start p-6 overflow-auto" data-slide="1" style="background: linear-gradient(180deg, #2c1810 0%, #4a2c17 100%);">
+    <h2 class="font-bangers text-6xl md:text-7xl text-yellow-400 drop-shadow-[3px_3px_0_#000] mb-8">1. DAS PROBLEM</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl w-full"><!-- Der Impuls -->
+     <div class="bg-white rounded-2xl p-6 meme-img">
+      <h3 class="font-bangers text-2xl text-red-600 mb-3">🔥 Der Impuls</h3><img src="https://media.giphy.com/media/l1KVaj5UcbHwrBMqI/giphy.gif" alt="texting" class="w-full h-32 object-cover rounded-lg mb-3" loading="lazy" onerror="this.style.background='#ff6b6b'; this.alt='📱';">
+      <p class="text-sm"><strong>3 Uhr nachts:</strong> "Ich schreibe NUR EINMAL!"</p>
+      <p class="text-red-600 font-bold mt-2">= KATASTROPHE 🤡</p>
+     </div><!-- Der Alte-Pizza-Karton-Effect -->
+     <div class="bg-white rounded-2xl p-6 meme-img">
+      <h3 class="font-bangers text-2xl text-orange-600 mb-3">🍕 Pizza-Karton-Effect</h3><img src="https://media.giphy.com/media/3o7TKnO6Wve6502iJ2/giphy.gif" alt="sad" class="w-full h-32 object-cover rounded-lg mb-3" loading="lazy" onerror="this.style.background='#ffc107'; this.alt='😭';">
+      <p class="text-sm"><strong>Fotos überall.</strong> Alte Erinnerungen = kalte Pizza</p>
+      <p class="text-orange-600 font-bold mt-2">Ungenießbar, aber man isst trotzdem!</p>
+     </div><!-- Das Perfekte Rezept -->
+     <div class="bg-white rounded-2xl p-6 meme-img">
+      <h3 class="font-bangers text-2xl text-purple-600 mb-3">📖 Rezepte</h3><img src="https://media.giphy.com/media/fH985LNdqFZXOFHygK/giphy.gif" alt="chef" class="w-full h-32 object-cover rounded-lg mb-3" loading="lazy" onerror="this.style.background='#9c27b0'; this.alt='👨‍🍳';">
+      <p class="text-sm"><strong>Angst vor Schluss?</strong> Wir geben dir fertige Texte!</p>
+      <p class="text-purple-600 font-bold mt-2">Fair. Klar. Ohne Drama.</p>
+     </div>
+    </div>
+   </div><!-- Slide 2: Wer braucht die App -->
+   <div class="slide h-full w-full flex-col items-center justify-start p-6 overflow-auto" data-slide="2" style="background: linear-gradient(180deg, #1a1a2e 0%, #16213e 100%);">
+    <h2 class="font-bangers text-6xl md:text-7xl text-pink-400 drop-shadow-[3px_3px_0_#000] mb-8">2. WER BRAUCHT UNS?</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl w-full"><!-- Die Schlussmacher -->
+     <div class="bg-gradient-to-br from-purple-600 to-pink-600 rounded-3xl p-6 meme-img">
+      <h3 class="font-bangers text-3xl text-white mb-4">😎 Die Schlussmacher</h3><img src="https://media.giphy.com/media/l0HlvtIPzPdt2usKs/giphy.gif" alt="walking away" class="w-full h-40 object-cover rounded-xl mb-4" loading="lazy" onerror="this.style.background='#9c27b0'; this.alt='😎';">
+      <p class="text-white text-sm"><strong>"Ich möchte fair Schluss machen..."</strong> ohne Drama</p>
+      <p class="text-yellow-300 font-bold mt-2">→ Wir zeigen euch den Weg!</p>
+     </div><!-- Die Verlassenen -->
+     <div class="bg-gradient-to-br from-blue-600 to-cyan-600 rounded-3xl p-6 meme-img">
+      <h3 class="font-bangers text-3xl text-white mb-4">😭 Die Verlassenen</h3><img src="https://media.giphy.com/media/OPU6wzx8JrHna/giphy.gif" alt="crying" class="w-full h-40 object-cover rounded-xl mb-4" loading="lazy" onerror="this.style.background='#2196f3'; this.alt='😭';">
+      <p class="text-white text-sm"><strong>"Plötzlich allein..."</strong> Seele braucht Hilfe 24/7</p>
+      <p class="text-yellow-300 font-bold mt-2">→ Wir sind eure Pizzeria!</p>
+     </div>
+    </div>
+   </div><!-- Slide 3: Lösungen -->
+   <div class="slide h-full w-full flex-col items-center justify-start p-4 overflow-auto" data-slide="3" style="background: linear-gradient(180deg, #0d7377 0%, #14ffec 100%);">
+    <h2 class="font-bangers text-5xl md:text-6xl text-white drop-shadow-[3px_3px_0_#000] mb-6">3. UNSERE LÖSUNGEN</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-5xl w-full">
+     <div class="bg-red-500 rounded-2xl p-5 meme-img">
+      <div class="text-5xl mb-2">
+       🚫
+      </div>
+      <h3 class="font-bangers text-2xl text-white">Smart Blocker</h3>
+      <p class="text-white text-sm mt-2">Blockiert Ex um 3 Uhr nachts!</p>
+     </div>
+     <div class="bg-blue-500 rounded-2xl p-5 meme-img">
+      <div class="text-5xl mb-2">
+       🥶
+      </div>
+      <h3 class="font-bangers text-2xl text-white">Das Gefrierfach</h3>
+      <p class="text-white text-sm mt-2">Alte Fotos weg → Kopf frei!</p>
+     </div>
+     <div class="bg-purple-500 rounded-2xl p-5 meme-img">
+      <div class="text-5xl mb-2">
+       📖
+      </div>
+      <h3 class="font-bangers text-2xl text-white">Die Rezepte</h3>
+      <p class="text-white text-sm mt-2">Fertige Texte für faire Trennungen</p>
+     </div>
+     <div class="bg-green-500 rounded-2xl p-5 meme-img">
+      <div class="text-5xl mb-2">
+       📊
+      </div>
+      <h3 class="font-bangers text-2xl text-white">Bestellstatus</h3>
+      <p class="text-white text-sm mt-2">Sehe dein neues Ich wachsen!</p>
+     </div>
+     <div class="bg-yellow-500 rounded-2xl p-5 meme-img md:col-span-2">
+      <div class="text-5xl mb-2">
+       👋
+      </div>
+      <h3 class="font-bangers text-2xl text-gray-800">Gruß aus der Küche</h3>
+      <p class="text-gray-800 text-sm mt-2"><strong>Forum + tägliche Inspiration</strong> für deine Zukunft</p>
+     </div>
+    </div>
+   </div><!-- Slide 4: Warum wir gewinnen -->
+   <div class="slide h-full w-full flex-col items-center justify-center p-6" data-slide="4" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);">
+    <h2 class="font-bangers text-5xl md:text-7xl text-white drop-shadow-[3px_3px_0_#000] mb-8">4. WARUM GEWINNEN WIR?</h2>
+    <div class="bg-white rounded-3xl p-8 meme-img max-w-3xl w-full text-center">
+     <div class="flex justify-center gap-3 mb-6 flex-wrap">
+      <div class="text-center"><span class="text-5xl">👨‍🍳</span>
+       <p class="font-bold text-sm">Koch</p>
+      </div><span class="text-4xl">+</span>
+      <div class="text-center"><span class="text-5xl">🍽️</span>
+       <p class="font-bold text-sm">Kellner</p>
+      </div><span class="text-4xl">+</span>
+      <div class="text-center"><span class="text-5xl">🛵</span>
+       <p class="font-bold text-sm">Lieferant</p>
+      </div><span class="text-4xl">=</span>
+      <div class="text-center"><span class="text-5xl animate-pulse-glow">💣</span>
+       <p class="font-bold text-red-600">GEWINNER!</p>
+      </div>
+     </div>
+     <p class="font-bangers text-3xl text-gray-800">Wir sind DEIN Kellner, Koch UND Lieferant in EINER App! 🎯</p>
+     <p class="text-lg text-gray-700 mt-4">Andere geben nur Tipps. Wir machen es EINFACH und EFFEKTIV! ✨</p>
+    </div>
+   </div><!-- Slide 5: Call to Action -->
+   <div class="slide h-full w-full flex-col items-center justify-center p-6 relative overflow-hidden" data-slide="5" style="background: linear-gradient(135deg, #ff0844 0%, #ffb199 100%);">
+    <div class="absolute inset-0 pointer-events-none">
+     <div class="emoji-rain" style="left: 10%;">
+      🎉
+     </div>
+     <div class="emoji-rain" style="left: 30%; animation-delay: 0.3s;">
+      💣
+     </div>
+     <div class="emoji-rain" style="left: 50%; animation-delay: 0.6s;">
+      🔥
+     </div>
+     <div class="emoji-rain" style="left: 70%; animation-delay: 0.9s;">
+      💪
+     </div>
+     <div class="emoji-rain" style="left: 90%; animation-delay: 1.2s;">
+      ✨
+     </div>
+    </div>
+    <div class="relative z-10 text-center max-w-3xl">
+     <h2 class="font-bangers text-7xl md:text-8xl text-white drop-shadow-[4px_4px_0_#000] mb-6">5. MACH MIT!</h2>
+     <div class="bg-white rounded-3xl p-8 meme-img">
+      <p class="font-bangers text-4xl text-red-600 mb-4">Es ist Zeit für DEINE Zukunft!</p>
+      <div class="flex justify-center gap-4 mb-6"><img src="https://media.giphy.com/media/3ohzdIuqJoo8QdKlnW/giphy.gif" alt="excited" class="w-32 h-24 object-cover rounded-xl meme-img" loading="lazy" onerror="this.style.background='#ff0844'; this.alt='🎉';"> <span class="text-7xl animate-bounce-crazy">💣</span> <img src="https://media.giphy.com/media/l4Ho0At2UD2d7WyD6/giphy.gif" alt="victory" class="w-32 h-24 object-cover rounded-xl meme-img" loading="lazy" onerror="this.style.background='#ff0844'; this.alt='💪';">
+      </div>
+      <div class="space-y-2 text-gray-800 mb-6">
+       <p class="text-lg">✅ Keine 3-Uhr-nachts Nachrichten</p>
+       <p class="text-lg">✅ Schnelleres Comeback</p>
+       <p class="text-lg">✅ Neue beste Version von dir!</p>
+      </div>
+     </div><button id="download-btn" class="font-bangers text-3xl mt-6 bg-gradient-to-r from-yellow-400 to-orange-500 text-white px-10 py-5 rounded-full meme-img hover:scale-110 transition-transform animate-bounce-crazy"> 💣 JETZT STARTEN! 💣 </button>
+    </div>
+   </div><!-- Navigation -->
+   <div class="fixed bottom-6 left-1/2 transform -translate-x-1/2 flex items-center gap-4 bg-black bg-opacity-70 rounded-full px-6 py-3 z-50"><button id="prev-btn" class="text-white text-3xl hover:scale-125 transition-transform disabled:opacity-50">⬅️</button>
+    <div id="slide-indicators" class="flex gap-2"><button class="slide-dot w-4 h-4 rounded-full bg-white transition-all" data-slide="0"></button> <button class="slide-dot w-4 h-4 rounded-full bg-opacity-40 bg-white" data-slide="1"></button> <button class="slide-dot w-4 h-4 rounded-full bg-opacity-40 bg-white" data-slide="2"></button> <button class="slide-dot w-4 h-4 rounded-full bg-opacity-40 bg-white" data-slide="3"></button> <button class="slide-dot w-4 h-4 rounded-full bg-opacity-40 bg-white" data-slide="4"></button> <button class="slide-dot w-4 h-4 rounded-full bg-opacity-40 bg-white" data-slide="5"></button>
+    </div><button id="next-btn" class="text-white text-3xl hover:scale-125 transition-transform">➡️</button>
+   </div>
+  </div>
+  <script>
+    const defaultConfig = { main_title: 'LA BOMBA', font_family: 'Bangers' };
+    let config = { ...defaultConfig };
+    let currentSlide = 0;
+    const totalSlides = 6;
+
+    function updateSlide(index) {
+      const slides = document.querySelectorAll('.slide');
+      const dots = document.querySelectorAll('.slide-dot');
+      
+      slides.forEach((slide, i) => {
+        slide.classList.toggle('active', i === index);
+      });
+      
+      dots.forEach((dot, i) => {
+        if (i === index) {
+          dot.classList.add('bg-white');
+          dot.classList.remove('bg-opacity-40');
+        } else {
+          dot.classList.remove('bg-white');
+          dot.classList.add('bg-opacity-40');
+        }
+      });
+      
+      document.getElementById('prev-btn').disabled = index === 0;
+      document.getElementById('next-btn').disabled = index === totalSlides - 1;
+      currentSlide = index;
+    }
+
+    document.getElementById('prev-btn').addEventListener('click', () => {
+      if (currentSlide > 0) updateSlide(currentSlide - 1);
+    });
+
+    document.getElementById('next-btn').addEventListener('click', () => {
+      if (currentSlide < totalSlides - 1) updateSlide(currentSlide + 1);
+    });
+
+    document.querySelectorAll('.slide-dot').forEach(dot => {
+      dot.addEventListener('click', () => updateSlide(parseInt(dot.dataset.slide)));
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' && currentSlide < totalSlides - 1) updateSlide(currentSlide + 1);
+      if (e.key === 'ArrowLeft' && currentSlide > 0) updateSlide(currentSlide - 1);
+    });
+
+    document.getElementById('download-btn').addEventListener('click', () => {
+      const btn = document.getElementById('download-btn');
+      btn.textContent = '🎉 DU BIST DABEI! 🎉';
+      setTimeout(() => btn.textContent = '💣 JETZT STARTEN! 💣', 2000);
+    });
+
+    async function onConfigChange(newConfig) {
+      const title = document.getElementById('main-title');
+      if (title) {
+        title.textContent = newConfig.main_title || defaultConfig.main_title;
+        title.style.fontFamily = `${newConfig.font_family || defaultConfig.font_family}, cursive`;
+      }
+    }
+
+    function mapToCapabilities(cfg) {
+      return {
+        recolorables: [],
+        borderables: [],
+        fontEditable: { get: () => cfg.font_family || defaultConfig.font_family, set: (value) => { cfg.font_family = value; window.elementSdk.setConfig({ font_family: value }); } },
+        fontSizeable: undefined
+      };
+    }
+
+    function mapToEditPanelValues(cfg) {
+      return new Map([['main_title', cfg.main_title || defaultConfig.main_title]]);
+    }
+
+    if (window.elementSdk) {
+      window.elementSdk.init({ defaultConfig, onConfigChange, mapToCapabilities, mapToEditPanelValues });
+    }
+
+    updateSlide(0);
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9cc78c6ce5fb2d37',t:'MTc3MDg1MTcyOS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
